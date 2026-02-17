@@ -175,6 +175,7 @@ Five models were trained and evaluated:
 ---
 
 ## 📊 Graph Explanation
+<img width="715" height="355" alt="image" src="https://github.com/user-attachments/assets/66058f36-4366-4ab5-96a2-d45f014c0350" />
 
 A bar graph was plotted to compare accuracies across models and sampling techniques.
 
